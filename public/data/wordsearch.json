@@ -1,32 +1,32 @@
 {
-  "id": "2026-11-23",
+  "id": "2026-11-30",
   "title": "Country Living Word Search",
-  "weekLabel": "Week of Nov. 23, 2026 · Home for Thanksgiving",
-  "theme": "Thanksgiving week traditions around Brownsboro and Chandler: pies, porch time, games, parades, and family coming home",
+  "weekLabel": "Week of Nov. 30, 2026 · Deck the Halls",
+  "theme": "Decking the halls for Christmas around Brownsboro and Chandler: tree farms, twinkle lights, carols, and gingerbread",
   "author": "Kickapoo Kolache",
   "size": 14,
   "allowBackward": true,
-  "seed": 20261123,
+  "seed": 20261130,
   "grid": [
-    "GGENILLABTOOFD",
-    "RFWPOCOUSINSDW",
-    "ATHANKSGIVINGO",
-    "NDISMEBHWEWSPK",
-    "DOPEPORCHSWING",
-    "MMPHIJCOONDGCA",
-    "AIEEAPWIATAJAP",
-    "NNDPNYNZODRDZE",
-    "YOCSEORIPNTQIC",
-    "IERSDZBIKLLREA",
-    "PSEPACPHDPYMIN",
-    "YTAHRSITSEMYJP",
-    "AJMDARURRIAUTI",
-    "UHNAPTIMEMWEPE"
+    "EORNAMENTSSEFD",
+    "TYGIMHGGIGEXCN",
+    "WGUIEISGNAIDAU",
+    "IGAQNASISBUUNT",
+    "NTEREGKTEYIGDC",
+    "KGETLCERLTLNYR",
+    "LRINOAORYETICA",
+    "EURTPANNBBTLAC",
+    "LISTLLTDLRBONK",
+    "IGYVSNPOMFEREE",
+    "GTREEFARMOFANR",
+    "HGILWREATHBCDT",
+    "TCHRISTMASTREE",
+    "SPOINSETTIASES"
   ],
   "words": [
     {
-      "word": "THANKSGIVING",
-      "row": 2,
+      "word": "CHRISTMASTREE",
+      "row": 12,
       "col": 1,
       "dir": [
         0,
@@ -34,8 +34,80 @@
       ]
     },
     {
-      "word": "PECANPIE",
-      "row": 6,
+      "word": "TREEFARM",
+      "row": 10,
+      "col": 1,
+      "dir": [
+        0,
+        1
+      ]
+    },
+    {
+      "word": "WREATH",
+      "row": 11,
+      "col": 4,
+      "dir": [
+        0,
+        1
+      ]
+    },
+    {
+      "word": "GARLAND",
+      "row": 2,
+      "col": 1,
+      "dir": [
+        1,
+        1
+      ]
+    },
+    {
+      "word": "MISTLETOE",
+      "row": 1,
+      "col": 4,
+      "dir": [
+        1,
+        1
+      ]
+    },
+    {
+      "word": "POINSETTIA",
+      "row": 13,
+      "col": 1,
+      "dir": [
+        0,
+        1
+      ]
+    },
+    {
+      "word": "ORNAMENTS",
+      "row": 0,
+      "col": 1,
+      "dir": [
+        0,
+        1
+      ]
+    },
+    {
+      "word": "TINSEL",
+      "row": 0,
+      "col": 8,
+      "dir": [
+        1,
+        0
+      ]
+    },
+    {
+      "word": "CAROLING",
+      "row": 11,
+      "col": 11,
+      "dir": [
+        -1,
+        0
+      ]
+    },
+    {
+      "word": "NUTCRACKER",
+      "row": 1,
       "col": 13,
       "dir": [
         1,
@@ -43,111 +115,39 @@
       ]
     },
     {
-      "word": "PUMPKINPIE",
-      "row": 13,
+      "word": "CANDYCANE",
+      "row": 1,
       "col": 12,
       "dir": [
-        -1,
-        -1
+        1,
+        0
       ]
     },
     {
-      "word": "WHIPPEDCREAM",
+      "word": "GINGERBREAD",
       "row": 1,
       "col": 2,
       "dir": [
         1,
-        0
-      ]
-    },
-    {
-      "word": "WISHBONE",
-      "row": 13,
-      "col": 10,
-      "dir": [
-        -1,
-        -1
-      ]
-    },
-    {
-      "word": "FOOTBALL",
-      "row": 0,
-      "col": 12,
-      "dir": [
-        0,
-        -1
-      ]
-    },
-    {
-      "word": "PARADE",
-      "row": 13,
-      "col": 4,
-      "dir": [
-        -1,
-        0
-      ]
-    },
-    {
-      "word": "DOMINOES",
-      "row": 3,
-      "col": 1,
-      "dir": [
-        1,
-        0
-      ]
-    },
-    {
-      "word": "PORCHSWING",
-      "row": 4,
-      "col": 4,
-      "dir": [
-        0,
         1
       ]
     },
     {
-      "word": "ROADTRIP",
-      "row": 4,
-      "col": 6,
+      "word": "STOCKINGS",
+      "row": 8,
+      "col": 2,
       "dir": [
-        1,
+        -1,
         1
       ]
     },
     {
-      "word": "COUSINS",
+      "word": "TWINKLELIGHTS",
       "row": 1,
-      "col": 5,
-      "dir": [
-        0,
-        1
-      ]
-    },
-    {
-      "word": "GRANDMA",
-      "row": 0,
       "col": 0,
       "dir": [
         1,
         0
-      ]
-    },
-    {
-      "word": "HAYRIDE",
-      "row": 5,
-      "col": 3,
-      "dir": [
-        1,
-        1
-      ]
-    },
-    {
-      "word": "NAPTIME",
-      "row": 13,
-      "col": 2,
-      "dir": [
-        0,
-        1
       ]
     }
   ]

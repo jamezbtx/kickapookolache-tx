@@ -1,0 +1,691 @@
+{
+  "id": "2027-01-11",
+  "title": "Country Living Crossword",
+  "weekLabel": "Week of Jan. 11, 2027",
+  "theme": "Late winter on the farm: new calves and garden plans",
+  "author": "Kickapoo Kolache",
+  "size": 13,
+  "grid": [
+    "CAR..GAP..ASK",
+    "HUE.SAGE..LIE",
+    "IRE.LION.GALE",
+    "CALVINGSEASON",
+    "...ADS.ILL...",
+    "TOON..SOL.ABS",
+    "EARS.CAN.BLUE",
+    "EKE.ROW..ELSE",
+    "...OUR.ATE...",
+    "GARDENPLANNER",
+    "AMID.DRAB.APE",
+    "TEN..OARS.PEA",
+    "END..GYM..EEL"
+  ],
+  "numbers": [
+    [
+      1,
+      2,
+      3,
+      0,
+      0,
+      4,
+      5,
+      6,
+      0,
+      0,
+      7,
+      8,
+      9
+    ],
+    [
+      10,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0
+    ],
+    [
+      13,
+      0,
+      0,
+      0,
+      14,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0
+    ],
+    [
+      16,
+      0,
+      0,
+      17,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      19,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      21,
+      22,
+      23,
+      0,
+      0,
+      0,
+      24,
+      0,
+      0,
+      0,
+      25,
+      26,
+      27
+    ],
+    [
+      28,
+      0,
+      0,
+      0,
+      0,
+      29,
+      0,
+      0,
+      0,
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      31,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      0,
+      0,
+      33,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      34,
+      0,
+      0,
+      0,
+      35,
+      36,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      37,
+      38,
+      39,
+      0,
+      0,
+      0,
+      40,
+      0,
+      0,
+      0,
+      41,
+      42,
+      43
+    ],
+    [
+      44,
+      0,
+      0,
+      0,
+      0,
+      45,
+      0,
+      0,
+      0,
+      0,
+      46,
+      0,
+      0
+    ],
+    [
+      47,
+      0,
+      0,
+      0,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      49,
+      0,
+      0
+    ],
+    [
+      50,
+      0,
+      0,
+      0,
+      0,
+      51,
+      0,
+      0,
+      0,
+      0,
+      52,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "answer": "CAR",
+      "clue": "Family vehicle"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 5,
+      "answer": "GAP",
+      "clue": "Fence opening"
+    },
+    {
+      "num": 7,
+      "row": 0,
+      "col": 10,
+      "answer": "ASK",
+      "clue": "Inquire"
+    },
+    {
+      "num": 10,
+      "row": 1,
+      "col": 0,
+      "answer": "HUE",
+      "clue": "Shade of color"
+    },
+    {
+      "num": 11,
+      "row": 1,
+      "col": 4,
+      "answer": "SAGE",
+      "clue": "Wise"
+    },
+    {
+      "num": 12,
+      "row": 1,
+      "col": 10,
+      "answer": "LIE",
+      "clue": "Rest on a hammock"
+    },
+    {
+      "num": 13,
+      "row": 2,
+      "col": 0,
+      "answer": "IRE",
+      "clue": "Wrath"
+    },
+    {
+      "num": 14,
+      "row": 2,
+      "col": 4,
+      "answer": "LION",
+      "clue": "Big cat"
+    },
+    {
+      "num": 15,
+      "row": 2,
+      "col": 9,
+      "answer": "GALE",
+      "clue": "Strong wind"
+    },
+    {
+      "num": 16,
+      "row": 3,
+      "col": 0,
+      "answer": "CALVINGSEASON",
+      "clue": "Time when a herd's new calves arrive"
+    },
+    {
+      "num": 19,
+      "row": 4,
+      "col": 3,
+      "answer": "ADS",
+      "clue": "Newspaper notices"
+    },
+    {
+      "num": 20,
+      "row": 4,
+      "col": 7,
+      "answer": "ILL",
+      "clue": "Under the weather"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 0,
+      "answer": "TOON",
+      "clue": "Cartoon"
+    },
+    {
+      "num": 24,
+      "row": 5,
+      "col": 6,
+      "answer": "SOL",
+      "clue": "Sun, in Spanish"
+    },
+    {
+      "num": 25,
+      "row": 5,
+      "col": 10,
+      "answer": "ABS",
+      "clue": "Sit-up muscles"
+    },
+    {
+      "num": 28,
+      "row": 6,
+      "col": 0,
+      "answer": "EARS",
+      "clue": "Listeners"
+    },
+    {
+      "num": 29,
+      "row": 6,
+      "col": 5,
+      "answer": "CAN",
+      "clue": "Put up preserves"
+    },
+    {
+      "num": 30,
+      "row": 6,
+      "col": 9,
+      "answer": "BLUE",
+      "clue": "Sky color"
+    },
+    {
+      "num": 31,
+      "row": 7,
+      "col": 0,
+      "answer": "EKE",
+      "clue": "Squeeze (out), as a narrow win"
+    },
+    {
+      "num": 32,
+      "row": 7,
+      "col": 4,
+      "answer": "ROW",
+      "clue": "Line of seats at church"
+    },
+    {
+      "num": 33,
+      "row": 7,
+      "col": 9,
+      "answer": "ELSE",
+      "clue": "Otherwise"
+    },
+    {
+      "num": 34,
+      "row": 8,
+      "col": 3,
+      "answer": "OUR",
+      "clue": "Belonging to us"
+    },
+    {
+      "num": 35,
+      "row": 8,
+      "col": 7,
+      "answer": "ATE",
+      "clue": "Cleaned one's plate"
+    },
+    {
+      "num": 37,
+      "row": 9,
+      "col": 0,
+      "answer": "GARDENPLANNER",
+      "clue": "Notebook for mapping out spring rows"
+    },
+    {
+      "num": 44,
+      "row": 10,
+      "col": 0,
+      "answer": "AMID",
+      "clue": "In the middle of"
+    },
+    {
+      "num": 45,
+      "row": 10,
+      "col": 5,
+      "answer": "DRAB",
+      "clue": "Dull"
+    },
+    {
+      "num": 46,
+      "row": 10,
+      "col": 10,
+      "answer": "APE",
+      "clue": "Mimic"
+    },
+    {
+      "num": 47,
+      "row": 11,
+      "col": 0,
+      "answer": "TEN",
+      "clue": "Two fives"
+    },
+    {
+      "num": 48,
+      "row": 11,
+      "col": 5,
+      "answer": "OARS",
+      "clue": "Rowboat paddles"
+    },
+    {
+      "num": 49,
+      "row": 11,
+      "col": 10,
+      "answer": "PEA",
+      "clue": "Pod veggie"
+    },
+    {
+      "num": 50,
+      "row": 12,
+      "col": 0,
+      "answer": "END",
+      "clue": "Last part"
+    },
+    {
+      "num": 51,
+      "row": 12,
+      "col": 5,
+      "answer": "GYM",
+      "clue": "School PE spot"
+    },
+    {
+      "num": 52,
+      "row": 12,
+      "col": 10,
+      "answer": "EEL",
+      "clue": "Snakelike fish"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 0,
+      "answer": "CHIC",
+      "clue": "Stylish"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 1,
+      "answer": "AURA",
+      "clue": "Glow"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 2,
+      "answer": "REEL",
+      "clue": "Fishing gear"
+    },
+    {
+      "num": 4,
+      "row": 0,
+      "col": 5,
+      "answer": "GAINS",
+      "clue": "Makes progress"
+    },
+    {
+      "num": 5,
+      "row": 0,
+      "col": 6,
+      "answer": "AGOG",
+      "clue": "Eager"
+    },
+    {
+      "num": 6,
+      "row": 0,
+      "col": 7,
+      "answer": "PENSION",
+      "clue": "Retirement check"
+    },
+    {
+      "num": 7,
+      "row": 0,
+      "col": 10,
+      "answer": "ALAS",
+      "clue": "\"Too bad!\""
+    },
+    {
+      "num": 8,
+      "row": 0,
+      "col": 11,
+      "answer": "SILO",
+      "clue": "Grain tower"
+    },
+    {
+      "num": 9,
+      "row": 0,
+      "col": 12,
+      "answer": "KEEN",
+      "clue": "Sharp"
+    },
+    {
+      "num": 11,
+      "row": 1,
+      "col": 4,
+      "answer": "SLID",
+      "clue": "Slipped"
+    },
+    {
+      "num": 15,
+      "row": 2,
+      "col": 9,
+      "answer": "GAL",
+      "clue": "Lady, in Texas talk"
+    },
+    {
+      "num": 17,
+      "row": 3,
+      "col": 3,
+      "answer": "VANS",
+      "clue": "Church group vehicles"
+    },
+    {
+      "num": 18,
+      "row": 3,
+      "col": 8,
+      "answer": "ELL",
+      "clue": "L-shaped wing on a farmhouse"
+    },
+    {
+      "num": 21,
+      "row": 5,
+      "col": 0,
+      "answer": "TEE",
+      "clue": "T-shirt, informally"
+    },
+    {
+      "num": 22,
+      "row": 5,
+      "col": 1,
+      "answer": "OAK",
+      "clue": "Post ___ (Texas tree)"
+    },
+    {
+      "num": 23,
+      "row": 5,
+      "col": 2,
+      "answer": "ORE",
+      "clue": "Mined rock"
+    },
+    {
+      "num": 24,
+      "row": 5,
+      "col": 6,
+      "answer": "SAW",
+      "clue": "Woodworking tool"
+    },
+    {
+      "num": 25,
+      "row": 5,
+      "col": 10,
+      "answer": "ALL",
+      "clue": "Every bit"
+    },
+    {
+      "num": 26,
+      "row": 5,
+      "col": 11,
+      "answer": "BUS",
+      "clue": "School ride"
+    },
+    {
+      "num": 27,
+      "row": 5,
+      "col": 12,
+      "answer": "SEE",
+      "clue": "Understand"
+    },
+    {
+      "num": 29,
+      "row": 6,
+      "col": 5,
+      "answer": "CORNDOG",
+      "clue": "Fair food on a stick"
+    },
+    {
+      "num": 30,
+      "row": 6,
+      "col": 9,
+      "answer": "BEEN",
+      "clue": "Has ___ there"
+    },
+    {
+      "num": 32,
+      "row": 7,
+      "col": 4,
+      "answer": "RUE",
+      "clue": "Regret"
+    },
+    {
+      "num": 34,
+      "row": 8,
+      "col": 3,
+      "answer": "ODD",
+      "clue": "Unusual"
+    },
+    {
+      "num": 35,
+      "row": 8,
+      "col": 7,
+      "answer": "ALARM",
+      "clue": "Morning wake-up signal"
+    },
+    {
+      "num": 36,
+      "row": 8,
+      "col": 8,
+      "answer": "TABS",
+      "clue": "Bills"
+    },
+    {
+      "num": 37,
+      "row": 9,
+      "col": 0,
+      "answer": "GATE",
+      "clue": "Pasture entry"
+    },
+    {
+      "num": 38,
+      "row": 9,
+      "col": 1,
+      "answer": "AMEN",
+      "clue": "Prayer ending"
+    },
+    {
+      "num": 39,
+      "row": 9,
+      "col": 2,
+      "answer": "RIND",
+      "clue": "Melon skin"
+    },
+    {
+      "num": 40,
+      "row": 9,
+      "col": 6,
+      "answer": "PRAY",
+      "clue": "Say grace"
+    },
+    {
+      "num": 41,
+      "row": 9,
+      "col": 10,
+      "answer": "NAPE",
+      "clue": "Back of the neck"
+    },
+    {
+      "num": 42,
+      "row": 9,
+      "col": 11,
+      "answer": "EPEE",
+      "clue": "Fencing sword"
+    },
+    {
+      "num": 43,
+      "row": 9,
+      "col": 12,
+      "answer": "REAL",
+      "clue": "Genuine"
+    }
+  ],
+  "themeEntries": [
+    "CALVINGSEASON",
+    "GARDENPLANNER"
+  ],
+  "generated": true
+}

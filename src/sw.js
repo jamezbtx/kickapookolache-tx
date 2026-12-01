@@ -40,3 +40,16 @@ self.addEventListener("notificationclick", (e) => {
     return self.clients.openWindow(url);
   }));
 });
+
+// Dec 2026: if the browser replaces or expires the alert subscription, re-subscribe and tell the server right away
+// (fired by Firefox and some others; Chrome doesn't fire it, so push.js also re-checks on every visit).
+function b64ToU8(s) { s = (s + "===".slice((s.length + 3) % 4)).replace(/-/g, "+").replace(/_/g, "/"); const r = atob(s), a = new Uint8Array(r.length); for (let i = 0; i < r.length; i++) a[i] = r.charCodeAt(i); return a; }
+self.addEventListener("pushsubscriptionchange", (e) => {
+  const oldEndpoint = e.oldSubscription && e.oldSubscription.endpoint;
+  e.waitUntil((e.newSubscription ? Promise.resolve(e.newSubscription) :
+    fetch("/api/push-key", { cache: "no-store" }).then((r) => r.json())
+      .then((k) => self.registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToU8(k.publicKey) })))
+    .then((sub) => fetch("/api/push-subscribe", { method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ subscription: sub.toJSON(), oldEndpoint: oldEndpoint || undefined }) }))
+    .catch(() => {}));
+});

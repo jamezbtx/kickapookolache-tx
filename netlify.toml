@@ -55,3 +55,18 @@
   [headers.values]
     Cache-Control = "no-cache"
     Service-Worker-Allowed = "/"
+
+# Bandwidth fix (prepared Nov. 30, 2026; James OK'd preparing): let browsers and link-preview
+# services (Facebook) keep images for 7 days instead of re-downloading them every time.
+# /assets and /images hold only image files (jpg, jpeg, png, gif, webp, svg). HTML, JS, JSON
+# data and functions are NOT covered and keep Netlify's default (always revalidate).
+# If you ever replace an image, give it a new filename (e.g. -v2) so nobody sees the old copy.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

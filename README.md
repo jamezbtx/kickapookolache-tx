@@ -91,3 +91,5 @@ stored in the story's `assets/spotlights/<slug>/` folder, with `og:image` + `twi
 `og:image:width=2400`, `og:image:height=1260`. Render it at device scale factor 2 from the template in
 `/workspace/kickapoo-ops/editorial/templates/og/` (see its README). `node build.js` prints a WARN for any story page that is not on this standard.
 (Pastor Heath and the two column pages predate it.)
+
+**Bandwidth note (prepared Nov. 30, 2026; see BANDWIDTH-FIX.md):** images under /assets and /images are served with a 7-day cache, so a replaced image needs a NEW filename. Steven James and Lake Palestine use 1200x630 `-og-v2-1200x630.jpg` cards to cut Facebook re-fetch bandwidth; build.js will WARN for those two, which is expected.

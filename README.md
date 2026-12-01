@@ -35,6 +35,7 @@ Published to kickapookolache.com Oct. 11, 2026 (James): production deploy 6acb84
 Oct. 11, 2026 mobile width fix (grids use minmax(0, 1fr); panel h2 rules full width): production deploy 6acbbb9f1c6d685cecb9c1a1. Rollback target 6acb8461fc7dc02f6ad5118a.
 Oct. 22, 2026 Lake Palestine state park story (Rodney Franklin) published 9:01 AM CT: production deploy 6ada179492ff80f5d3164e5b (commit 0f9d96b). Rollback target 6ad60f089344222be5d45987.
 Oct. 27, 2026 Normandy / Norwegian cemetery story published 9:44 AM CT (branch normandy-2026-10-27): production deploy 6ae0b92eb5cb9bf2f77a016f. Rollback target 6adf4933ed525e54105d2fe8.
+Dec. 1, 2026 Holly Jolly Christmas parade story (/holly-jolly-parade-2026) published together with the bandwidth fix (7-day image cache, recompressed og images, Steven James/Lake Palestine v2 og cards) at about 7:11 AM CT (James: "publish"): production deploy 6b0ec763ca4665d865be4a94 (branch bandwidth-fix-2026-12 @ ad3e1f5, merged into commscheck-ad). Rollback target 6b0d85b7fa019749411a19a7.
 Note: Blobs store `essentials` is site-wide, so draft/branch deploys read the same `/api/essentials` blob that production's
 scheduled `daily-essentials` writes. Branch deploys never run the schedule; a history entry added on a draft only appears
 after production runs the new code (or a manual re-run).

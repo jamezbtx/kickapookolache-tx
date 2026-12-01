@@ -1,4 +1,4 @@
-# Bandwidth fix: prepared Nov. 30, 2026 (NOT deployed)
+# Bandwidth fix: prepared Nov. 30, 2026; DEPLOYED Dec. 1, 2026 (prod deploy 6b0ec763ca4665d865be4a94, with the Holly Jolly story)
 
 Branch `bandwidth-fix-2026-12`, made from `commscheck-ad` at 1f10697. Before starting I checked that the live public/ files matched exactly: all 258 file SHA-1s were identical to the live deploy.
 Status: prepared only. Do not publish until James says "publish".
